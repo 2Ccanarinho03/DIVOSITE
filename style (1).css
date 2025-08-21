@@ -1,0 +1,430 @@
+:root {
+  --bg: #FFF8DC;
+  --text: #9a0000; /* contraste melhorado */
+  --highlight: #FFD700;
+  --contrast-bg: #270000;
+  --contrast-text: #ffff00ff; /* amarelo puro para contraste máximo */
+}
+
+body {
+  font-family: 'Archivo', sans-serif;
+  margin: 0;
+  background: linear-gradient(to bottom, var(--bg), var(--highlight));
+  color: var(--text);
+  line-height: 1.6;
+  font-size: 100%;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+header.navbar {
+  background-color: var(--text);
+  color: #fff; /* melhor contraste */
+  padding: 2rem;
+  text-align: center;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--text);
+  padding-bottom: 0.5rem;
+  color: var(--text);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.controls {
+  margin-top: 1rem;
+}
+
+.btn {
+  background-color: var(--highlight);
+  color: #000; /* melhor contraste */
+  border: none;
+  padding: 0.5rem 1rem;
+  margin: 0.3rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+.img-responsive {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: #fff;
+  border-left: 8px solid var(--text);
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  color: #222; /* texto mais escuro */
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.timeline {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  padding: 2rem 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--text);
+}
+
+.timeline li {
+  position: relative;
+  background: #ff9a35; /* contraste melhorado */
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 30%;
+  text-align: center;
+  color: #222;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+figcaption {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  color: var(--text);
+}
+
+blockquote {
+  font-style: italic;
+  margin: 1rem 0;
+  padding-left: 1rem;
+  border-left: 4px solid var(--text);
+  color: var(--text);
+}
+
+.historia {
+  background-color: #fff8a6; /* contraste melhorado */
+  padding: 1rem;
+  border-left: 6px solid var(--text);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  color: #222;
+}
+
+.video-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+iframe {
+  width: 100%;
+  height: 200px;
+  border-radius: 8px;
+}
+
+#quiz {
+  text-align: center;
+}
+
+#quiz-result {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+footer {
+  background-color: #1C1C1C;
+  color: #f0f0f0;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Alto contraste refinado */
+.high-contrast {
+  background-color: var(--contrast-bg) !important;
+  color: var(--contrast-text) !important;
+}
+
+/* Fundo escuro para todas as seções */
+.high-contrast body,
+.high-contrast main,
+.high-contrast section,
+.high-contrast header,
+.high-contrast footer {
+  background-color: var(--contrast-bg) !important;
+  color: var(--contrast-text) !important;
+}
+
+/* Texto e links */
+.high-contrast h1,
+.high-contrast h2,
+.high-contrast h3,
+.high-contrast p,
+.high-contrast li,
+.high-contrast a,
+.high-contrast figcaption,
+.high-contrast blockquote {
+  color: var(--contrast-text) !important;
+}
+
+/* Cards e blocos */
+.high-contrast .card,
+.high-contrast .historia,
+.high-contrast .timeline li,
+.high-contrast .galeria-item {
+  background-color: var(--contrast-bg) !important;
+  color: var(--contrast-text) !important;
+  border: 2px solid var(--contrast-text);
+  box-shadow: none;
+}
+
+/* Botões */
+.high-contrast .btn {
+  background-color: var(--contrast-text) !important;
+  color: var(--contrast-bg) !important;
+  border: 2px solid var(--contrast-text);
+}
+
+/* Linha da timeline */
+.high-contrast .timeline::before {
+  background-color: var(--contrast-text);
+}
+
+/* Imagens da galeria */
+.high-contrast .galeria-item img {
+  filter: brightness(120%) contrast(150%);
+  border: 2px solid var(--contrast-text);
+  border-radius: 8px;
+}
+/* Seção de contato herda fundo do site */
+#contato {
+  background: transparent;
+  padding: 2rem 1rem;
+  margin-bottom: 3rem;
+}
+
+/* Card de contato centralizado e integrado */
+.contato-card {
+  background-color: #ffffff6e;
+  border-left: 8px solid var(--text);
+  padding: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  color: #222;
+}
+
+/* Título e texto */
+.contato-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--text);
+  padding-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.contato-card p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Formulário */
+.contato-card form {
+  margin-top: 1rem;
+}
+
+.contato-card label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: bold;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.contato-card input,
+.contato-card textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1.2rem;
+  border: 1px solid var(--text);
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: 'Archivo', sans-serif;
+  background-color: #fff;
+  color: #222;
+}
+
+/* Botão */
+.contato-card .btn {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  background-color: var(--highlight);
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+
+.contato-card .btn:hover {
+  transform: scale(1.05);
+}
+
+/* Alto contraste refinado */
+.high-contrast #contato {
+  background-color: var(--contrast-bg) !important;
+  padding: 2rem 1rem !important;
+}
+
+.high-contrast .contato-card {
+  background-color: var(--contrast-bg) !important;
+  color: var(--contrast-text) !important;
+  border: 2px solid var(--contrast-text);
+  max-width: 900px !important;
+  margin: 0 auto !important;
+  padding: 1.5rem !important;
+  box-shadow: none !important;
+}
+
+.high-contrast .contato-card input,
+.high-contrast .contato-card textarea {
+  background-color: var(--contrast-bg) !important;
+  color: var(--contrast-text) !important;
+  border: 2px solid var(--contrast-text);
+}
+
+.high-contrast .contato-card .btn {
+  background-color: var(--contrast-text) !important;
+  color: var(--contrast-bg) !important;
+  border: 2px solid var(--contrast-text);
+}
+/* Container geral do quiz */
+.quiz-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+/* Card de cada quiz */
+.quiz-card {
+  background-color: #fff;
+  border-left: 8px solid var(--text);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  color: #222;
+}
+
+/* Pergunta */
+.quiz-question {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+/* Botões */
+.quiz-options .btn {
+  margin: 0.3rem;
+  background-color: var(--highlight);
+  color: #000;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+
+.quiz-options .btn:hover {
+  transform: scale(1.05);
+}
+
+/* Resultado */
+.quiz-result {
+  margin-top: 1rem;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* Alto contraste para quiz */
+.high-contrast .quiz-card {
+  background-color: var(--contrast-bg) !important;
+  color: var(--contrast-text) !important;
+  border: 2px solid var(--contrast-text);
+}
+
+.high-contrast .quiz-question,
+.high-contrast .quiz-result {
+  color: var(--contrast-text) !important;
+}
+
+.high-contrast .quiz-options .btn {
+  background-color: var(--contrast-text) !important;
+  color: var(--contrast-bg) !important;
+  border: 2px solid var(--contrast-text);
+}

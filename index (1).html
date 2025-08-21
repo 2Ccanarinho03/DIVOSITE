@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vozes do Brasil</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+  <header class="navbar">
+    <h1>Vozes do Brasil</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#movimentos">Movimentos</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#vozes">Vozes</a></li>
+        <li><a href="#historias">Histórias</a></li>
+        <li><a href="#videos">Vídeos</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+      </ul>
+    </nav>
+    <div class="controls">
+      <button id="contrast-btn" class="btn">Alto Contraste</button>
+      <button onclick="increaseFont()" class="btn">A+</button>
+      <button onclick="decreaseFont()" class="btn">A−</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre" data-aos="fade-up">
+      <h2>Sobre o Projeto</h2>
+      <p>Este site celebra movimentos populares que marcaram a história do Brasil, destacando suas lutas por justiça, igualdade e dignidade.</p>
+      <p>Desde o século XX, o Brasil tem sido palco de intensas mobilizações populares que moldaram sua democracia. Este projeto busca preservar a memória desses movimentos, valorizando as vozes que desafiaram injustiças e inspiraram mudanças sociais.</p>
+      <img src="image copy 3.png" alt="Imagem sobre o projeto" class="img-responsive" />
+    </section>
+
+    <section id="movimentos" data-aos="fade-up">
+      <h2>Movimentos em Destaque</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>MST</h3>
+          <p>Criado em 1984, o MST é voltado para a reforma agrária...</p>
+          <img src="mstband.png" alt="Imagem do MST" class="img-responsive" />
+        </article>
+        <article class="card">
+          <h3>MTST</h3>
+          <p>Fundado em 1997, o MTST luta pelo direito à moradia digna...</p>
+          <img src="image copy.png" alt="Imagem do MTST" class="img-responsive" />
+        </article>
+        <article class="card">
+          <h3>Diretas Já</h3>
+          <p>Movimento político popular entre 1983 e 1984...</p>
+          <img src="image copy 2.png" alt="Imagem do Diretas Já" class="img-responsive" />
+        </article>
+        <article class="card">
+          <h3>UNE</h3>
+          <p>Fundada em 1937, representa estudantes universitários...</p>
+          <img src="image copy 8.png" alt="Estudantes da UNE" class="img-responsive" />
+        </article>
+      </div>
+    </section>
+
+    <section id="impacto" data-aos="fade-up">
+      <h2>Impacto e Conquistas</h2>
+      <ul>
+        <li><strong>350 mil famílias assentadas</strong> pelo MST.</li>
+        <li><strong>MTST influenciou políticas habitacionais</strong>.</li>
+        <li><strong>Diretas Já mobilizou milhões</strong>.</li>
+        <li><strong>UNE contribuiu para o fim da ditadura</strong>.</li>
+      </ul>
+    </section>
+
+    <section id="linha-do-tempo" data-aos="fade-up">
+      <h2>Linha do Tempo</h2>
+      <ul class="timeline">
+        <li><strong>1983:</strong> Diretas Já</li>
+        <li><strong>1984:</strong> Fundação do MST</li>
+        <li><strong>1997:</strong> Criação do MTST</li>
+      </ul>
+    </section>
+
+    <section id="galeria" data-aos="fade-up">
+      <h2>Galeria Histórica</h2>
+      <div class="galeria">
+        <figure>
+          <img src="image copy 4.png" alt="Manifestação do MST" class="img-responsive" />
+          <figcaption>Lula discursa durante a Greve dos Metalúrgicos, 1979</figcaption>
+        </figure>
+        <figure>
+          <img src="image copy 5.png" alt="Manifestação do MST" class="img-responsive" />
+          <figcaption>Banner de manifestação durante a ditadura militar pedindo por eleições diretas para presidente</figcaption>
+        </figure>
+        <figure>
+          <img src="image copy 6.png" alt="Manifestação do MST" class="img-responsive" />
+          <figcaption>Ato pela reinvindicação de moradias, org. MTST</figcaption>
+        </figure>
+        <figure>
+          <img src="image copy 7.png" alt="Manifestação do MST" class="img-responsive" />
+          <figcaption>Passeata do MST pela reforma agrária</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="vozes" data-aos="fade-up">
+      <h2>Vozes dos Movimentos</h2>
+      <blockquote>“A terra é de quem nela trabalha.” — João Pedro Stédile (MST)</blockquote>
+      <blockquote>“Moradia digna é um direito, não um privilégio.” — Guilherme Boulos (MTST)</blockquote>
+      <blockquote>“A juventude tem o poder de transformar o país.” — UNE</blockquote>
+    </section>
+
+    <section id="historias" data-aos="fade-up">
+  <h2>Histórias que Inspiram</h2>
+
+  <div class="historia">
+    <p><strong>Maria, assentada pelo MST:</strong> “Antes, vivíamos sem terra e sem esperança. Hoje, temos escola, produção e dignidade.”</p>
+  </div>
+<p></p>
+  <div class="historia">
+    <p><strong>Jorge, morador de ocupação do MTST:</strong> “Construímos nossas casas com as próprias mãos. Lutamos juntos e hoje temos água, luz e respeito.”</p>
+  </div>
+<p></p>
+  <div class="historia">
+    <p><strong>Ana, estudante da UNE:</strong> “A UNE me deu voz. Participei de debates, protestos e hoje sou professora em escola pública.”</p>
+  </div>
+<p></p>
+  <div class="historia">
+    <p><strong>Raimundo, agricultor familiar:</strong> “Com o apoio do MST, aprendi a plantar sem veneno e vender direto para a comunidade. Minha renda dobrou.”</p>
+  </div>
+<p></p>
+  <div class="historia">
+    <p><strong>Luana, jovem ativista:</strong> “Nas ocupações do MTST, aprendi sobre política, direitos e solidariedade. Hoje sou vereadora na minha cidade.”</p>
+  </div>
+  <p></p>
+
+  <div class="historia">
+    <p><strong>Eduardo, ex-militante das Diretas Já:</strong> “Vi o Brasil acordar. A praça lotada, as vozes unidas. Foi ali que entendi o poder do povo.”</p>
+  </div>
+</section>
+
+
+    <section id="videos" data-aos="fade-up">
+      <h2>Documentários e Entrevistas</h2>
+      <div class="video-container">
+        <iframe src="https://www.youtube.com/watch?v=LQDyQdVZWOU" title="Documentário MST" frameborder="0" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/watch?v=EClqBpOl2JA" title="Entrevista MTST" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="quiz" data-aos="fade-up">
+  <h2>Quiz Interativo</h2>
+
+  <!-- Quiz 1: Independência -->
+  <div class="quiz-item">
+    <p>Em que ano o Brasil declarou sua independência de Portugal?</p>
+    <button onclick="checkAnswer(this, '1822', '1822')" class="btn">1822</button>
+    <button onclick="checkAnswer(this, '1889', '1822')" class="btn">1889</button>
+    <button onclick="checkAnswer(this, '1500', '1822')" class="btn">1500</button>
+    <p class="quiz-result"></p>
+  </div>
+
+  <!-- Quiz 2: Ditadura -->
+  <div class="quiz-item">
+    <p>Qual foi o período da ditadura militar no Brasil?</p>
+    <button onclick="checkAnswer(this, '1964–1985', '1964–1985')" class="btn">1964–1985</button>
+    <button onclick="checkAnswer(this, '1930–1945', '1964–1985')" class="btn">1930–1945</button>
+    <button onclick="checkAnswer(this, '1988–2022', '1964–1985')" class="btn">1988–2022</button>
+    <p class="quiz-result"></p>
+  </div>
+
+  <!-- Quiz 3: Diretas Já -->
+  <div class="quiz-item">
+    <p>O movimento “Diretas Já” exigia:</p>
+    <button onclick="checkAnswer(this, 'Eleições diretas para presidente', 'Eleições diretas para presidente')" class="btn">Eleições diretas para presidente</button>
+    <button onclick="checkAnswer(this, 'Fim da escravidão', 'Eleições diretas para presidente')" class="btn">Fim da escravidão</button>
+    <button onclick="checkAnswer(this, 'Criação do SUS', 'Eleições diretas para presidente')" class="btn">Criação do SUS</button>
+    <p class="quiz-result"></p>
+  </div>
+
+  <!-- Quiz 4: Cidadania -->
+  <div class="quiz-item">
+    <p>Qual documento garante os direitos civis dos brasileiros?</p>
+    <button onclick="checkAnswer(this, 'Constituição Federal', 'Constituição Federal')" class="btn">Constituição Federal</button>
+    <button onclick="checkAnswer(this, 'Código Penal', 'Constituição Federal')" class="btn">Código Penal</button>
+    <button onclick="checkAnswer(this, 'Lei de Responsabilidade Fiscal', 'Constituição Federal')" class="btn">Lei de Responsabilidade Fiscal</button>
+    <p class="quiz-result"></p>
+  </div>
+
+  <!-- Quiz 5: Movimentos sociais -->
+  <div class="quiz-item">
+    <p>Qual movimento é conhecido por lutar pela reforma agrária?</p>
+    <button onclick="checkAnswer(this, 'MST', 'MST')" class="btn">MST</button>
+    <button onclick="checkAnswer(this, 'MTST', 'MST')" class="btn">MTST</button>
+    <button onclick="checkAnswer(this, 'UNE', 'MST')" class="btn">UNE</button>
+    <p class="quiz-result"></p>
+  </div>
+</section>
+
+  </main>
+<section id="contato" data-aos="fade-up">
+  <div class="card contato-card">
+    <h2>Entre em Contato</h2>
+    <p>Quer compartilhar sua história, tirar dúvidas ou colaborar com o projeto? Fale com a gente!</p>
+    
+    <form action="anacarolmarinho767@gmail.com" method="post" enctype="text/plain">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+  </div>
+</section>
+  <footer>
+    <p>© 2025 Vozes do Brasil. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
